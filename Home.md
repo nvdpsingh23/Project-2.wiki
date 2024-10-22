@@ -26,7 +26,7 @@ Visionary Tales is an interactive web application that transforms Facebook API i
 ![image](https://github.com/user-attachments/assets/bda94e66-a4a0-42e5-9c42-89e058ba4bc5) 
 
 #### Story Generation (Generated Output)
-- **Functionality:** Based on the API analysis, the system creates personalized stories that incorporate the user's uploaded images.
+- **Functionality:** Based on the API analysis, the system creates personalized stories that incorporate the fetched image.
 - **Interface:** Users can view the generated stories along with the corresponding images and have options to edit, save, or share the story.
 
 ### 3. Storage and Retrieval of Data
