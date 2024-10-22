@@ -11,9 +11,9 @@ Visionary Tales is an interactive web application that transforms Facebook API i
 
 ### 2. Overview of the Interface
 
-#### User Input (Image Upload)
-- **Functionality:** Users can upload images, which will be analyzed to generate unique stories.
-- **Interface:** The user-friendly interface includes a drag-and-drop area or file upload button for image uploads, with instructions on acceptable formats (JPEG, PNG) and a description of the application's purpose.
+#### User Input 
+- **Functionality:** Users can login, which will be analyzed to generate unique stories.
+- **Interface:** The user-friendly interface includes a login portal for their facebook, which will fetch images, using Facebook API,
 
 **Mockup Example:**
 - Collecting Images Using Facebook API.
