@@ -1,6 +1,5 @@
 ## Project Proposal: Visionary Tales Using Google Vision API
 
-### Done By
 **Group 10**  
 **Jathin Kalyanam (ql7229)**  
 **Navdeep Singh (eh8100)**  
