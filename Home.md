@@ -7,7 +7,7 @@
 **Sree Vardhan Reddy Aerva (ie3497)**  
 
 ### 1. Purpose of the Application
-Visionary Tales is an interactive web application that transforms user-uploaded images into personalized digital narratives. By analyzing objects, scenes, and emotions in the images using the Google Vision API, the app creates captivating stories, enabling users to relive their experiences through visually-driven storytelling.
+Visionary Tales is an interactive web application that transforms Facebook API images into personalized digital narratives. By analyzing objects, scenes, and emotions in the images using the Google Vision API, the app creates captivating stories, enabling users to relive their experiences through visually-driven storytelling.
 
 ### 2. Overview of the Interface
 
@@ -16,11 +16,10 @@ Visionary Tales is an interactive web application that transforms user-uploaded 
 - **Interface:** The user-friendly interface includes a drag-and-drop area or file upload button for image uploads, with instructions on acceptable formats (JPEG, PNG) and a description of the application's purpose.
 
 **Mockup Example:**
-- Large image upload area with icons and text prompts.
-- Button labeled "Analyze Image" or "Generate Story" post-upload.
+- Collecting Images Using Facebook API.
 
 #### Image Analysis and Data Generation
-- **Process:** Once an image is uploaded, the Google Vision API analyzes the content, identifying objects, emotions, and scenes.
+- **Process:** Once an image is fetched, the Google Vision API analyzes the content, identifying objects, emotions, and scenes.
 - **Data Flow:** The API’s results (labels and metadata) are stored in the backend database and linked to narrative elements.
 - **Database Interaction:** The analysis results (labels, metadata) are saved and associated with the user's profile for easy future retrieval.
 
@@ -67,7 +66,7 @@ Visionary Tales is an interactive web application that transforms user-uploaded 
 ![image](https://github.com/user-attachments/assets/3cb50716-49d6-4a3e-ab58-b92eb7aaf4c7)
 
 
-1. User uploads an image → Image sent to Google Vision API for analysis.
+1. Image is fetched from Facebook → Image sent to Google Vision API for analysis.
 2. Image labels are stored in the **Image Analysis Results** table.
 3. Generated stories are created and stored in the **Generated Stories** table.
 4. Users save stories, and they are stored in the **Saved Stories** table linked to their profiles.
