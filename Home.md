@@ -16,6 +16,9 @@ Visionary Tales is an interactive web application that transforms Facebook API i
 
 **Mockup Example:**
 - Collecting Images Using Facebook API.
+<img width="949" alt="Screenshot 2024-10-29 at 10 07 05 AM" src="https://github.com/user-attachments/assets/d660c8fe-6dc5-4a8a-9854-2d7dbd28ac0c">
+<img width="948" alt="Screenshot 2024-10-29 at 10 07 16 AM" src="https://github.com/user-attachments/assets/24d9e174-2aa5-4b89-81b7-5ad2f83e04d4">
+<img width="823" alt="Screenshot 2024-10-29 at 10 01 21 AM" src="https://github.com/user-attachments/assets/b9d0f43b-64a4-4207-8efa-b041183f3c60">
 
 #### Image Analysis and Data Generation
 - **Process:** Once an image is fetched, the Google Vision API analyzes the content, identifying objects, emotions, and scenes.
@@ -37,7 +40,8 @@ Visionary Tales is an interactive web application that transforms Facebook API i
 - Users can revisit their profiles to view or manage previously generated stories and images. The dashboard provides options to interact with saved stories.
 
 ### 4. Output of the Application
-![image](https://github.com/user-attachments/assets/cdd7fdd5-7414-4100-ba7e-17424f6af278)
+<img width="823" alt="Screenshot 2024-10-29 at 10 01 21 AM" src="https://github.com/user-attachments/assets/49cd1688-cdf2-4f0c-9021-44e417517dc0">
+
 
 #### Primary Output
 - A personalized narrative based on the image content analyzed by the Google Vision API.
