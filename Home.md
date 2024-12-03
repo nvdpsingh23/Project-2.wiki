@@ -38,6 +38,8 @@ Visionary Tales is an interactive web application that transforms Pinterest API 
 
 #### Retrieval and Interaction
 - Users can revisit their profiles to view or manage previously generated stories and images. The dashboard provides options to interact with saved stories.
+![image](https://github.com/user-attachments/assets/1071c143-7e9d-4d6d-b17f-71704649ba1f)
+
 
 ### 4. Output of the Application
 <img width="1470" alt="Screenshot 2024-12-02 at 11 31 45 PM" src="https://github.com/user-attachments/assets/bd8ceb09-c2ea-43be-9a64-745ba494f106">
