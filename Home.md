@@ -16,9 +16,10 @@ Visionary Tales is an interactive web application that transforms Pinterest API 
 
 **Mockup Example:**
 - Collecting Images Using Pinterest API.
-<img width="949" alt="Screenshot 2024-10-29 at 10 07 05 AM" src="https://github.com/user-attachments/assets/d660c8fe-6dc5-4a8a-9854-2d7dbd28ac0c">
-<img width="948" alt="Screenshot 2024-10-29 at 10 07 16 AM" src="https://github.com/user-attachments/assets/24d9e174-2aa5-4b89-81b7-5ad2f83e04d4">
-<img width="823" alt="Screenshot 2024-10-29 at 10 01 21 AM" src="https://github.com/user-attachments/assets/b9d0f43b-64a4-4207-8efa-b041183f3c60">
+![image](https://github.com/user-attachments/assets/c382c160-994a-40ce-a094-90564c5b0e3a)
+<img width="1470" alt="Screenshot 2024-12-02 at 11 31 26 PM" src="https://github.com/user-attachments/assets/49f873a0-7197-409d-b41e-4a628272d7ae">
+<img width="1470" alt="Screenshot 2024-12-02 at 11 30 09 PM" src="https://github.com/user-attachments/assets/1b00b0b7-a654-43b3-b5c5-d1da95456841">
+
 
 #### Image Analysis and Data Generation
 - **Process:** Once an image is fetched, the Google Vision API analyzes the content, identifying objects, emotions, and scenes.
