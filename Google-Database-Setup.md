@@ -7,7 +7,7 @@ The app uses **Firestore**, a NoSQL cloud database, to store and manage Pinteres
 
 ### Data Structure
 **Collections:**
-- `userPins`
+- `visionaryTales`
 
 **Fields:**
 - `pinId`: Unique identifier for the Pinterest pin (e.g., "abc123xyz").
