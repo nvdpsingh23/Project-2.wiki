@@ -5,6 +5,18 @@
 **Navdeep Singh (eh8100)**  
 **Sree Vardhan Reddy Aerva (ie3497)**  
 
+
+## Table of Contents
+1. [Intro](./Intro)
+2. [Description](./Description)
+3. [Code](./Code)
+4. [Demonstration](./Demonstration)
+5. [Google Database Setup](./Google-Database-Setup)
+6. [YouTube Video](./YouTube-Video)
+7. [Analytics Report](./Analytics-Report)
+
+---
+
 ### 1. Purpose of the Application
 Visionary Tales is an interactive web application that transforms Pinterest API images into personalized digital narratives. By analyzing objects, scenes, and emotions in the images using the Google Vision API, the app creates captivating stories, enabling users to relive their experiences through visually-driven storytelling.
 
