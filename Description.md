@@ -7,7 +7,7 @@
 
 ## Commit History
 ### Screenshot showing the history of commits:
-![Commit History Screenshot](<img width="1397" alt="Screenshot 2024-12-04 at 9 32 54 PM" src="https://github.com/user-attachments/assets/e6b45325-34f1-478a-a952-438151002aea">)
+<img width="1397" alt="Screenshot 2024-12-04 at 9 32 54 PM" src="https://github.com/user-attachments/assets/e6b45325-34f1-478a-a952-438151002aea">
 
 
 
