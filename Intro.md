@@ -19,7 +19,6 @@ The application is live and accessible via the following link:
 
 👉 **[Visionary Tales - Live Application](https://triple-water-443615-h6.uc.r.appspot.com/)**  
 
-Log in now to create your personalized vision stories!
 
 ---
 
