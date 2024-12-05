@@ -91,8 +91,6 @@ Visionary Tales is an interactive web application that transforms Pinterest API 
    - Stores user-selected stories for future reference.
 
 #### Data Flow:
-![image](https://github.com/user-attachments/assets/3cb50716-49d6-4a3e-ab58-b92eb7aaf4c7)
-
 
 1. Image is fetched from Pinterest → Image sent to Google Vision API for analysis.
 2. Image labels are stored in the **Image Analysis Results** table.
