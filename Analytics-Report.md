@@ -2,7 +2,7 @@
 
 ## 1. Pinterest Analytics
 
-[Download the PDF Analytics Report](#) *(https://github.com/user-attachments/files/18018262/Analytics.Report.pdf)*
+[Download the PDF Analytics Report](https://github.com/user-attachments/files/18018282/Analytics.Report.pdf)
 
 ### 1.1 Performance Overview
 - **Total Audience**:
@@ -95,8 +95,7 @@ Pinterest app metrics show promising engagement growth during late November. By 
 ## 4. Analytics Report PDF
 
 You can download the complete **Analytics Report** from the PDF file below:
-
-[Download the PDF Analytics Report](#) *(https://github.com/user-attachments/files/18018262/Analytics.Report.pdf)*
+[Download the PDF Analytics Report](https://github.com/user-attachments/files/18018282/Analytics.Report.pdf)
 
 
 ---
