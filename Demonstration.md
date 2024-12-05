@@ -3,15 +3,15 @@
 ## 1. Results for Different Pins
 Below are separate screenshots showing the application's results for different Pinterest pins:
 
-### 1.1 Pin 1: [Pin Description or Title]
+### 1.1 Pin 1: 
 #### Pin 1 Results
 ![Pin 1 Results](https://github.com/user-attachments/assets/965c08be-e7b7-46cd-b9c2-8f405de19598) 
 
-### 1.2 Pin 2: [Pin Description or Title]
+### 1.2 Pin 2: 
 #### Pin 2 Results
 ![Pin 2 Results](https://github.com/user-attachments/assets/27b2d8c2-61fc-4f4c-8174-7711b8d4c71d)
 
-### 1.3 Pin 3: [Pin Description or Title]
+### 1.3 Pin 3: 
 #### Pin 3 Results
 ![Pin 3 Results](https://github.com/user-attachments/assets/866f99d5-5ee4-4652-903f-f0425ff9405a)
 
