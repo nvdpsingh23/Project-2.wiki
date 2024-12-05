@@ -19,7 +19,6 @@ Here are screenshots showing the changes in the issue board during development:
 
 - <img width="1331" alt="Screenshot 2024-12-04 at 9 40 53 PM" src="https://github.com/user-attachments/assets/51fb6c8a-78bf-4d5e-8e23-9ee4d2cc80d9">
 
-- 
-<img width="969" alt="Screenshot 2024-12-04 at 9 40 18 PM" src="https://github.com/user-attachments/assets/d19c32d6-a4fa-4bbc-9bad-9c4b8638f42b">
+- <img width="969" alt="Screenshot 2024-12-04 at 9 40 18 PM" src="https://github.com/user-attachments/assets/d19c32d6-a4fa-4bbc-9bad-9c4b8638f42b">
 
 - <img width="1003" alt="Screenshot 2024-12-04 at 9 39 53 PM" src="https://github.com/user-attachments/assets/ca46b649-7850-4890-b1a6-52e8eabb3390">
