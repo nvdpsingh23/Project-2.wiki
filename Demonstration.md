@@ -9,11 +9,11 @@ Below are separate screenshots showing the application's results for different P
 
 ### 1.2 Pin 2: [Pin Description or Title]
 #### Pin 2 Results
-![Pin 2 Results](https://github.com/user-attachments/assets/8ccea211-658e-4ff0-a652-2201da9acec4)
+![Pin 2 Results](https://github.com/user-attachments/assets/27b2d8c2-61fc-4f4c-8174-7711b8d4c71d)
 
 ### 1.3 Pin 3: [Pin Description or Title]
 #### Pin 3 Results
-![Pin 3 Results](https://github.com/user-attachments/assets/49792c7e-8204-4301-85d1-ae12a46d5f88)
+![Pin 3 Results](https://github.com/user-attachments/assets/866f99d5-5ee4-4652-903f-f0425ff9405a)
 
 
 ## 2. Fetching and Analyzing User's Pinterest Pins
